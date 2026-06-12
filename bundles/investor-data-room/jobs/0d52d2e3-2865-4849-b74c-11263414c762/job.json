@@ -1,0 +1,21 @@
+{
+  "id": "0d52d2e3-2865-4849-b74c-11263414c762",
+  "name": "Data Room One-Pager PDF Generator",
+  "type": "python",
+  "folder": "data-room",
+  "command": "python3 code/main.py --downloads",
+  "requirements": [
+    "reportlab"
+  ],
+  "dependsOn": [],
+  "retries": {
+    "maxAttempts": 1,
+    "backoffMs": 1000
+  },
+  "retentionDays": 14,
+  "outputMode": "natural",
+  "memoryPolicy": "none",
+  "status": "pending",
+  "createdAt": "2026-06-12T15:42:31.960Z",
+  "updatedAt": "2026-06-12T15:42:31.960Z"
+}
